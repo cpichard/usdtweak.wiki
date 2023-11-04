@@ -1,6 +1,7 @@
 # Open a usd file
 
-To open a usd file with usdtweak, you can use usdtweak's file browser: 
+To open a usd file with usdtweak, you can use usdtweak's file browser under File / Open :
+
 
 <img width="581" alt="filebrowseropen" src="https://github.com/cpichard/usdtweak/assets/300243/8d9fc7ab-53ad-44b9-8cd2-29fac203f3f2">
 
