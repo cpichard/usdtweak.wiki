@@ -1,4 +1,4 @@
-## Opening an existing scene:
+## Opening an existing scene
 
 <img width="578" alt="image" src="https://github.com/user-attachments/assets/9bdf42b4-52e0-4584-bf01-4ab35db8f455">
 
