@@ -16,3 +16,17 @@
      4. Enable/Disable camera light
      5. Enable/Disable camera light
      6. Render delegate (Renderer) selection
+
+# UI Overview
+
+![Screenshot 2024-07-30 065300](https://github.com/user-attachments/assets/4de72683-763f-416b-9559-5c62579065c2)
+
+* Layer Hierarchy
+* Stage layer editor
+* Content Browser
+* Stage outliner
+* Attribute editor
+* Layer property editor 
+* Stage property editor
+* Content Browser
+
