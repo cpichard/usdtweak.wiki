@@ -13,8 +13,6 @@ To load the stage after opening right click the file in the content browser and 
 
 Alternatively you can drag and drop a usd file from the system file browser to usdtweak, it will be opened as a layer.
 
-# Payloads
-
 <img width="600" alt="payload option" src="https://github.com/user-attachments/assets/30a7ecfc-d941-4f18-966e-d235bbf3c205">
 
 Unchecking 'Load payload' defers the loading of any payload in the scene, this is useful for inspecting large scenes when loading all geometry isn't required.
