@@ -1,13 +1,9 @@
-## Opening an existing scene
+## Composing a stage
+usdtweak is built to leverage the full toolkit and flexibility of OpenUSD, including composition arcs. To add a composition arc first a prim must be targeted or created in the scene, this is available by right clicking a prim in the layer hierarchy UI window:
 
-<img width="578" alt="image" src="https://github.com/user-attachments/assets/9bdf42b4-52e0-4584-bf01-4ab35db8f455">
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/90924168-7a30-45ee-b3d2-4633e9df89b0">
 
-Unchecking **'Load payload'** defers the loading of any payload in the scene, this is useful for inspecting large scenes when loading all geometry isn't required.
+Then select the prim and choose the composition type required:
 
-Unchecking **'Open as stage'** will load only scene layer properties and metadata, no geometry will be loaded. To load the stage after opening right click the file in the content browser and select 'Load as stage'
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/85732290-4655-47b5-bfd3-700615acdf64">
 
-<img width="331" alt="image" src="https://github.com/user-attachments/assets/1a7b5621-6b60-4b0b-a914-1d1e13e8e3e9">
-
-
-## Composition arcs
-usdtweak is built on OpenUSD and supports all the main features and benefits of the schema, including composition arcs. To add a composition arc first a prim or child prim must be targeted or created in the scene:
