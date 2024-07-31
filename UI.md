@@ -19,14 +19,14 @@
 
 # UI Overview
 
-![Screenshot 2024-07-30 065300](https://github.com/user-attachments/assets/4de72683-763f-416b-9559-5c62579065c2)
+<img width="633" alt="image" src="https://github.com/user-attachments/assets/bd3e1af8-8a74-4983-a9d0-1703e04330e6">
 
-* Layer Hierarchy
-* Stage layer editor
-* Content Browser
-* Stage outliner
-* Attribute editor
-* Layer property editor 
-* Stage property editor
-* Content Browser
+* Layer Hierarchy - View layer properties and composition arcs of prims
+* Stage layer editor - Delete, re-order, mute and activate layers in the scene
+* Content Browser - Overview of open files
+* Stage outliner - Outline view of composed stage
+* Attribute editor - 
+* Layer property editor - Layer properties and metadata
+* Stage property editor - Make edits to composed stage prims and properties, prims must be selected from the stage outliner
+
 
