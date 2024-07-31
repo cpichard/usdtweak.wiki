@@ -1,6 +1,6 @@
 # Viewport
 
-<img width="701" alt="viewport" src="https://github.com/cpichard/usdtweak/assets/300243/d70b12cf-df4b-44cd-bfb0-16ccef42073b">
+<img width="700" alt="viewport" src="https://github.com/cpichard/usdtweak/assets/300243/d70b12cf-df4b-44cd-bfb0-16ccef42073b">
 
 1. Select the stage viewed in the viewport and the layer where the edits are written to. The pen icon is constantly used in the application for selecting the edit target, the layer storing the edits.
 2. Manipulator - Select the current edition manipulator.
@@ -19,14 +19,14 @@
 
 # UI Overview
 
-<img width="633" alt="image" src="https://github.com/user-attachments/assets/bd3e1af8-8a74-4983-a9d0-1703e04330e6">
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/bd3e1af8-8a74-4983-a9d0-1703e04330e6">
 
-* Layer Hierarchy - View layer properties and composition arcs of prims
-* Stage layer editor - Delete, re-order, mute and activate layers in the scene
-* Content Browser - Overview of open files
-* Stage outliner - Outline view of composed stage
-* Attribute editor - 
-* Layer property editor - Layer properties and metadata
-* Stage property editor - Make edits to composed stage prims and properties, prims must be selected from the stage outliner
+1. Layer Hierarchy - View layer properties and composition arcs of prims
+1. Stage layer editor - Delete, re-order, mute and activate layers in the scene
+1. Content Browser - Overview of open files
+1. Stage outliner - Outline view of composed stage
+1. Attribute editor - 
+1. Layer property editor - Layer properties and metadata
+1. Stage property editor - Make edits to composed stage prims and properties, prims must be selected from the stage outliner
 
 
