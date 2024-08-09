@@ -4,6 +4,7 @@
 ## [HowTo][howto]
 ## [Working-with-USD-scenes][workingusd]
 ## [Creating a new scene][Creating-a-new-scene]
+## [Text-editor][Text-editor]
 
 
 
@@ -16,3 +17,5 @@
 [howto]:https://github.com/cpichard/usdtweak/wiki/HowTo
 
 [Creating-a-new-scene]:https://github.com/cpichard/usdtweak/wiki/Creating-a-new-scene
+
+[Text-editor]:https://github.com/cpichard/usdtweak/wiki/Text-editor
