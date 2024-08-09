@@ -1,0 +1,20 @@
+To create a new scene and compose existing usd files can be achived by first creating a new scene from the UI:
+
+![image](https://github.com/user-attachments/assets/77c45bfc-b520-442f-8206-187f2871ce93)
+
+Enter scene name and save in the desired location.
+
+To start composing other elements, first add a root prim. The OpenUSD schema expects a root (default prim to be authored) in most cases
+
+![image](https://github.com/user-attachments/assets/021b7458-82ee-48d8-9617-e501b779d84f)
+
+
+Chile prims can then be added to the scene:
+
+![image](https://github.com/user-attachments/assets/9a294ee5-ab54-41f7-959e-c3a4dd59bbde)
+
+Or
+
+Add an existing usd file as a sub-layer:
+
+![image](https://github.com/user-attachments/assets/05f191bd-cbe0-417b-bb0c-599d523a11ca)
